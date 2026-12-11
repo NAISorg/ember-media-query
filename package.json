@@ -1,0 +1,105 @@
+{
+  "name": "ember-media-query",
+  "version": "1.1.0",
+  "description": "The default blueprint for Embroider v2 addons.",
+  "keywords": [
+    "ember-addon"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:NAISorg/ember-media-query.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "imports": {
+    "#src/*": "./src/*"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/index.js"
+    },
+    "./addon-main.js": "./addon-main.cjs",
+    "./*.css": "./dist/*.css",
+    "./*": {
+      "default": "./dist/*.js"
+    }
+  },
+  "files": [
+    "addon-main.cjs",
+    "declarations",
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "rollup --config",
+    "format": "prettier . --cache --write",
+    "lint": "concurrently \"pnpm:lint:*(!fix)\" --names \"lint:\" --prefixColors auto",
+    "lint:fix": "concurrently \"pnpm:lint:*:fix\" --names \"fix:\" --prefixColors auto && pnpm run format",
+    "lint:format": "prettier . --cache --check",
+    "lint:js": "eslint . --cache",
+    "lint:js:fix": "eslint . --fix",
+    "lint:publish": "pnpm build && publint run --level error",
+    "start": "vite dev --port 4200 --strictPort",
+    "test": "vite build --mode=development --out-dir dist-tests && testem --file testem.cjs ci --port 0",
+    "test:ember": "pnpm test",
+    "test:playwright": "playwright test"
+  },
+  "dependencies": {
+    "@embroider/addon-shim": "^1.11.0",
+    "@embroider/macros": "^1.21.4",
+    "decorator-transforms": "^2.4.0",
+    "tracked-built-ins": "^4.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.3",
+    "@babel/eslint-parser": "^8.1.2",
+    "@babel/runtime": "^8.1.3",
+    "@ember/test-helpers": "^5.8.0",
+    "@ember/test-waiters": "^4.1.2",
+    "@embroider/addon-dev": "^8.6.0",
+    "@embroider/compat": "^4.1.29",
+    "@embroider/core": "^4.6.10",
+    "@embroider/vite": "^1.8.1",
+    "@eslint/js": "^10.0.1",
+    "@glimmer/component": "^2.2.1",
+    "@playwright/test": "^1.66.0",
+    "@rollup/plugin-babel": "^7.1.0",
+    "babel-plugin-ember-template-compilation": "^4.0.2",
+    "concurrently": "^10.0.7",
+    "ember-qunit": "^9.2.1",
+    "ember-source": "^7.4.1",
+    "ember-strict-application-resolver": "^0.1.1",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-ember": "^13.11.5",
+    "eslint-plugin-import-x": "^4.18.1",
+    "eslint-plugin-n": "^18.5.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-ember-template-tag": "^2.1.8",
+    "publint": "^0.3.25",
+    "qunit": "^3.0.0",
+    "qunit-dom": "^3.6.0",
+    "release-plan": "^0.16.0",
+    "rollup": "^4.68.8",
+    "testem": "^3.21.5",
+    "vite": "^8.3.8"
+  },
+  "ember": {
+    "edition": "octane"
+  },
+  "ember-addon": {
+    "version": 2,
+    "type": "addon",
+    "main": "addon-main.cjs",
+    "app-js": {
+      "./helpers/media.js": "./dist/_app_/helpers/media.js",
+      "./services/media.js": "./dist/_app_/services/media.js"
+    }
+  },
+  "peerDependencies": {
+    "@ember/test-helpers": ">= 3.0.0",
+    "ember-source": ">= 4.12.0"
+  },
+  "packageManager": "pnpm@10.34.0"
+}
