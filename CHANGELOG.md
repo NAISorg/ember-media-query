@@ -1,5 +1,20 @@
 # Changelog
 
+## Release (2026-12-11)
+
+* ember-media-query 1.1.0 (minor)
+
+#### :rocket: Enhancement
+* `ember-media-query`
+  * [#17](https://github.com/NAISorg/ember-media-query/pull/17) Update to the modern ember addon blueprint ([@kategengler](https://github.com/kategengler))
+
+#### :bug: Bug Fix
+* `ember-media-query`
+  * [#15](https://github.com/NAISorg/ember-media-query/pull/15) Move from import inject -> import service to avoid deprecation ([@kategengler](https://github.com/kategengler))
+
+#### Committers: 1
+- Katie Gengler ([@kategengler](https://github.com/kategengler))
+
 ## Release (2025-03-18)
 
 * ember-media-query 1.0.3 (patch)
