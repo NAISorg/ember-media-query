@@ -13,19 +13,17 @@
 
 ## Building the addon
 
-- `cd ember-media-query`
 - `pnpm build`
 
 ## Running tests
 
-- `cd test-app`
 - `pnpm test` – Runs the test suite on the current Ember version
-- `pnpm test:watch` – Runs the test suite in "watch mode"
+- `pnpm test:playwright` – Runs the browser tests after `pnpm exec playwright install`
+- Run `pnpm start` and visit [http://localhost:4200/tests/](http://localhost:4200/tests/) to run QUnit interactively
 
 ## Running the test application
 
-- `cd test-app`
 - `pnpm start`
 - Visit the test application at [http://localhost:4200](http://localhost:4200).
 
-For more information on using ember-cli, visit [https://cli.emberjs.com/release/](https://cli.emberjs.com/release/).
+Development requires Node.js 22.18 or later on the 22.x line, or Node.js 24.11 or later, and pnpm.

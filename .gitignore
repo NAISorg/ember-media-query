@@ -5,6 +5,7 @@ node_modules/
 
 # misc
 .env*
+!.env.development
 .pnp*
 .pnpm-debug.log
 .sass-cache
@@ -20,3 +21,13 @@ yarn-error.log
 /yarn.lock.ember-try
 /pnpm-lock.ember-try.yaml
 
+
+/dist/
+/dist-tests/
+/declarations/
+/tmp/
+/config/optional-features.json
+/ember-cli-build.cjs
+/playwright-report/
+/test-results/
+/.prettiercache

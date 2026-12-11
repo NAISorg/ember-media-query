@@ -20,19 +20,17 @@ jobs:
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 22
           cache: pnpm
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
       - name: Install Playwright Browsers
         run: pnpm exec playwright install --with-deps
-        working-directory: test-app
       - name: Run Playwright tests
         run: pnpm exec playwright test
-        working-directory: test-app
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
           name: playwright-report
-          path: test-app/playwright-report/
+          path: playwright-report/
           retention-days: 30
