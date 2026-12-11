@@ -1,18 +1,22 @@
 {
   "solution": {
     "ember-media-query": {
-      "impact": "patch",
-      "oldVersion": "1.0.2",
-      "newVersion": "1.0.3",
+      "impact": "minor",
+      "oldVersion": "1.0.3",
+      "newVersion": "1.1.0",
       "tagName": "latest",
       "constraints": [
+        {
+          "impact": "minor",
+          "reason": "Appears in changelog section :rocket: Enhancement"
+        },
         {
           "impact": "patch",
           "reason": "Appears in changelog section :bug: Bug Fix"
         }
       ],
-      "pkgJSONPath": "./ember-media-query/package.json"
+      "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2025-03-18)\n\n* ember-media-query 1.0.3 (patch)\n\n#### :bug: Bug Fix\n* `ember-media-query`\n  * [#12](https://github.com/NAISorg/ember-media-query/pull/12) Fix setBreakpoint -- there was a chicken/egg setup issue with the ([@kategengler](https://github.com/kategengler))\n\n#### Committers: 1\n- Katie Gengler ([@kategengler](https://github.com/kategengler))\n"
+  "description": "## Release (2026-12-11)\n\n* ember-media-query 1.1.0 (minor)\n\n#### :rocket: Enhancement\n* `ember-media-query`\n  * [#17](https://github.com/NAISorg/ember-media-query/pull/17) Update to the modern ember addon blueprint ([@kategengler](https://github.com/kategengler))\n\n#### :bug: Bug Fix\n* `ember-media-query`\n  * [#15](https://github.com/NAISorg/ember-media-query/pull/15) Move from import inject -> import service to avoid deprecation ([@kategengler](https://github.com/kategengler))\n\n#### Committers: 1\n- Katie Gengler ([@kategengler](https://github.com/kategengler))\n"
 }
