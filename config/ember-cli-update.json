@@ -3,11 +3,11 @@
   "projectName": "ember-media-query",
   "packages": [
     {
-      "name": "@embroider/addon-blueprint",
-      "version": "4.1.0",
+      "name": "@ember/addon-blueprint",
+      "version": "0.23.2",
       "blueprints": [
         {
-          "name": "@embroider/addon-blueprint",
+          "name": "@ember/addon-blueprint",
           "isBaseBlueprint": true,
           "options": [
             "--ci-provider=github",
