@@ -81,11 +81,16 @@
     "publint": "^0.3.25",
     "qunit": "^3.0.0",
     "qunit-dom": "^3.6.0",
-    "release-plan": "^0.16.0",
+    "release-plan": "^0.20.1",
     "rollup": "^4.68.8",
     "testem": "^3.21.5",
     "vite": "^8.3.8"
   },
+  "peerDependencies": {
+    "@ember/test-helpers": ">= 3.0.0",
+    "ember-source": ">= 4.12.0"
+  },
+  "packageManager": "pnpm@10.34.0",
   "ember": {
     "edition": "octane"
   },
@@ -97,10 +102,5 @@
       "./helpers/media.js": "./dist/_app_/helpers/media.js",
       "./services/media.js": "./dist/_app_/services/media.js"
     }
-  },
-  "peerDependencies": {
-    "@ember/test-helpers": ">= 3.0.0",
-    "ember-source": ">= 4.12.0"
-  },
-  "packageManager": "pnpm@10.34.0"
+  }
 }
