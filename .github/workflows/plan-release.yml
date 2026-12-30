@@ -1,6 +1,11 @@
 name: Plan Release
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: Force release preparation even if the eligibility check would skip it
+        type: boolean
+        default: false
   push:
     branches:
       - main
@@ -25,12 +30,13 @@ jobs:
     name: Should we run release-plan prepare?
     runs-on: ubuntu-latest
     outputs:
-      should-prepare: ${{ steps.should-prepare.outputs.should-prepare }}
+      should-prepare: ${{ (github.event_name == 'workflow_dispatch' && inputs.force) || steps.should-prepare.outputs.should-prepare }}
     steps:
       - uses: release-plan/actions/should-prepare-release@6c545b2c64371f15e0114a01ba496614ed423e75 # v1.3.0
         with:
           ref: 'main'
         id: should-prepare
+        if: github.event_name != 'workflow_dispatch' || !inputs.force
 
   create-prepare-release-pr:
     name: Create Prepare Release PR
