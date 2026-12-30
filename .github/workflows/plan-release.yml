@@ -53,6 +53,7 @@ jobs:
         name: Run release-plan prepare
         with:
           ref: 'main'
+          package: '@nullvoxpopuli/release-plan'
         env:
           GITHUB_AUTH: ${{ secrets.GITHUB_TOKEN }}
         id: explanation
